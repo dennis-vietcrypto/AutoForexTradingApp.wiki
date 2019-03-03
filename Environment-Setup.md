@@ -23,5 +23,5 @@ https://github.com/dennis-vietcrypto/AutoForexTradingApp/blob/master/Installatio
 - Project Management: https://github.com/users/dennis-vietcrypto/projects/1
 ### Gmail
 - Vũ : duonglenguyenvu@gmail.com
-- Dũng : ...
+- Dũng : dungtang93@gmail.com
 ### Facebook/Messenger
